@@ -11,3 +11,4 @@ def main():
 if __name__ == "__main__":
     main()
 # Deterministic: same line every run, no network.
+# Revised: excuse kept under 120 chars for the one-line rule.
